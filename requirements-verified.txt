@@ -1,0 +1,5 @@
+numpy==1.26.4
+scipy==1.15.1
+physics-tenpy==1.1.1
+h5py==3.14.0
+threadpoolctl==3.5.0
